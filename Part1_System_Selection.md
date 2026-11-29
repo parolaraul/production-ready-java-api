@@ -10,6 +10,8 @@ This is Part1 system selection overview for SSW4351.System:RecioeAPI
 ### System Overview
 RecipeAPI is an open-source REST API application developed using Java and Spring Boot. It provides API functionality related to recipe management and demonstrates the implementation of a backend application.
 
+At this stage, the team has selected the target system for Part 1 and is preparing to examine its structure and implementation details in the upcoming steps.
+
 ### Reasons for Selection
 The team selected RecipeAPI based on the following criteria:
 
